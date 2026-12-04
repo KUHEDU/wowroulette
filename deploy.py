@@ -2,8 +2,8 @@
 import pathlib, sys
 D = pathlib.Path(r"c:/Users/KUH/OneDrive - 건국대학교병원/★김희준 업무자료★/★0. WoW Together/05_캠페인위크·팝업/08_WOW퀴즈&WOW룰렛")
 META = '''<meta name="robots" content="noindex,nofollow">
-<meta property="og:title" content="WOW 키캡 룰렛 — WOW Together">
-<meta property="og:description" content="레버를 당기면 일·서로·변화 문장 키캡 3개!">
+<meta property="og:title" content="WOW 룰렛 — WOW Together">
+<meta property="og:description" content="레버를 당기면 일·서로·변화, 오늘 내 WOW 문장 3개!">
 <meta property="og:image" content="https://kuhedu.github.io/wowroulette/og.png">
 <meta property="og:type" content="website">
 <meta name="mobile-web-app-capable" content="yes">
